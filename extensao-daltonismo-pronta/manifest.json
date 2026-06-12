@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Filtro para Daltonismo",
+  "version": "1.0",
+  "description": "Extensão que altera as cores da tela para ajudar pessoas com daltonismo",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
